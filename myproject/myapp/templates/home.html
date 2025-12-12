@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>About</title>
+</head>
+<body>
+    <h1>About Page</h1>
+
+    <h1>Welcome: {{ username }}</h1>
+    <p>Age: {{ age }}</p>
+    <p>Email: {{ email }}</p>
+
+    <p>
+        {% if age >= 18 %}
+            Adult
+        {% else %}
+            Child
+        {% endif %}
+    </p>
+
+    {% for x in fruits %}
+        <h1>{{ x }}</h1>
+    {% endfor %}
+
+    <hr>
+    <a href="{% url 'about' %}">Home</a>
+</body>
+</html>
